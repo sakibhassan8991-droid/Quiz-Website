@@ -1,0 +1,13 @@
+{
+  "name": "brainfuse-ai-quiz-generator",
+  "version": "1.0.0",
+  "description": "AI Quiz Generator using HTML, CSS, and JS powered by Gemini API",
+  "main": "index.html",
+  "scripts": {
+    "dev": "serve -l 3000"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
